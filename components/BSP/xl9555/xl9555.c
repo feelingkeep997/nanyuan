@@ -171,7 +171,7 @@ void xl9555_init(i2c_obj_t self)
     xl9555_read_byte(r_data, 2);
     
     xl9555_ioconfig(0xF003);
-    xl9555_pin_write(BEEP_IO, 1);
+    xl9555_pin_write(BEEP_IO, 0);
     xl9555_pin_write(SPK_EN_IO, 1);
 }
 

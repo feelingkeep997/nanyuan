@@ -4,7 +4,7 @@
 #include "driver/gpio.h"
 #include "stdio.h"
 #include "freertos/FreeRTOS.h"
-
+#include "xl9555.h"
 #define KEY_GPIO GPIO_NUM_27
 
 void key_init(void);

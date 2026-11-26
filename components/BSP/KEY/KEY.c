@@ -14,18 +14,11 @@ void key_init(void)
     };
         gpio_config(&cfg);
 }
-int KEY_Scan(void) {
-  static int last_key_state = 0;
-  int key_state = 0;
-
-  if (gpio_get_level(KEY_GPIO) == 0) {
-    vTaskDelay(pdMS_TO_TICKS(20));
-    key_state = (gpio_get_level(KEY_GPIO) == 0);
-  }
-
-  if (key_state && !last_key_state) {
-    printf("第十八组：陈闻辉，卓建森\n");
-  }
-  last_key_state = key_state;
-  return key_state;//按下返回1
+int KEY_Scan(void)
+{
+  if(gpio_get_level(KEY0_IO)==1) {return  0;}
+  if(gpio_get_level(KEY1_IO)==1) {return  1;}
+  if(gpio_get_level(KEY2_IO)==1) {return  2;}
+  if(gpio_get_level(KEY3_IO)==1) {return  3;}
+  return  4;
 }
