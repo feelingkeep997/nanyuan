@@ -37,5 +37,5 @@
     "IDF_TARGET": "esp32s3"
   },
   "idf.flashType": "UART",
-  "idf.port": "COM11"
+  "idf.port": "COM14"
 }
